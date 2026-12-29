@@ -1,0 +1,4 @@
+.env
+indexes/
+venv*/
+__pycache__/
